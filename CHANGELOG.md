@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.0.1
+
+- Retain only the first-diagram transcription and its combinatorial checks.
+- Use Livingston's identification of the two diagrams rather than recomputing it.
+- Keep the core marked bridge, geometry, finite quotient scripts and inputs unchanged.
+- Include the complete successful native rerun of 11 December 2026 (JST),
+  with source hashes, environment, logs and triangulations.
+- Replace the current reference records with the new run; do not duplicate
+  historical results in this release.
+- Correct the citation repository URL.
+
 ## v1.0.0
 
 Initial standalone release of the computational supplement for

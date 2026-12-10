@@ -4,6 +4,6 @@ title: "Computational Supplement for Framings of a Pair of Livingston's Knots"
 authors:
   - family-names: Arai
     given-names: Rion
-version: 1.0.0
+version: 1.0.1
 license: MIT
-repository-code: "https://github.com/rion-mu/livingston-framing-spectrum"
+repository-code: "https://github.com/rion-mu/framing-spectrum-1"

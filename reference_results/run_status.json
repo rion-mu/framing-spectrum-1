@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "started_utc": "2026-12-09T08:26:29.721671+00:00",
+  "started_utc": "2026-12-10T23:01:59.652654+00:00",
   "source_sha256": {
     "exact_pd_bridge.py": "5b441fe3274063d71890d6e7e47f97a2eef441c2fd2729d0a687e70165681d04",
     "verify_geometry.py": "9a4303d19f64461b62e0d7c05d7691c6c9a0888f08c74ba4c9289b4ed2cd38db",
@@ -8,8 +8,8 @@
     "check_reference_results.py": "bea703eb7ec640116bff3c1aceab6c399ef1968c62f59424674769ceda5f0939",
     "run_all.py": "28a6584804c9209b3b3a36aeacd39b183f044128d7fe1dfc6a71967ba9445a57",
     "expected_intervals.json": "f0c5340dd75a850efdded1674664151aca920de754183a8aac60176983de700e",
-    "diagram/verify_diagram.py": "696ba43eca42b9e26fc3e1a0579ae20de123560f863330124a5bda9e4aeffb16",
-    "diagram/figure_transcription.json": "2afd2deb9c7ade3bb186cc2290af55bc8db1ccf2bbe2e00c611b056c63a30f8a",
+    "diagram/verify_diagram.py": "e2c103dd8caa92aff3b54975ef60c1d96cda19b44dc9d3eceb10c54bad4a6ca5",
+    "diagram/figure_transcription.json": "24e1f6db36e537dd11d6b2222897a982b651dfe0d513f8d9cfb9ef6a493fd214",
     "inputs/Livingston_EK.tri": "3d09fcce2a10802ab634882b1b9a0de500eb055983626580a62b78187e740115",
     "inputs/Livingston_EJ.tri": "40bf7456c12d18d1fad9556a0671a18fe75b1e60c21aa2a9cac563284415aa6b"
   },
@@ -23,5 +23,5 @@
   "native_geometry_completed": true,
   "native_finite_completed": true,
   "current_step": "record_consistency",
-  "finished_utc": "2026-12-09T08:26:42.680001+00:00"
+  "finished_utc": "2026-12-10T23:02:11.132269+00:00"
 }

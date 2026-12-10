@@ -1,14 +1,14 @@
 # Framings of a Pair of Livingston's Knots — Computational Supplement
 
-Version **1.0.0**. This repository contains the computational data and
+Version **1.0.1**. This repository contains the computational data and
 verification scripts for *Framings of a Pair of Livingston's Knots* by
 Rion Arai. It is a self-contained supplement for the proof using verified
 hyperbolic geometry and finite quotients of the two marked exterior groups.
 
 ## Results
 
-The computations establish the marked correspondence between Livingston's
-link diagrams and the input triangulations, certify the volume intervals
+Starting with the PD code of Livingston's first diagram, the computations
+check the marked correspondence with the input triangulations, certify the volume intervals
 and cusp slope bounds used in the proof, and enumerate epimorphisms onto
 `PSL(2,7)` up to postcomposition by target automorphisms. There is one orbit
 (336 epimorphisms) for the K exterior and none for the J exterior. On the K
@@ -25,8 +25,8 @@ checks establish the claimed framing spectrum.
 
 ## Reproduce the computations
 
-The author's successful native run on 9 December 2026 used the following
-software in WSL2:
+The author's successful native run of v1.0.1 on 11 December 2026
+(Japan Standard Time; 10 December UTC) used the following software in WSL2:
 
 | Software | Version |
 | --- | --- |
@@ -46,7 +46,7 @@ python run_all.py --output-dir reproduction_run
 
 For a standalone SageMath installation use `sage -python` in place of
 `python`. Do not use `-O` or `PYTHONOPTIMIZE`. The output directory must
-not already exist. The runner checks the diagram transcriptions, exact
+not already exist. The runner checks the first-diagram transcription, exact
 marked identifications, verified geometry, finite quotients, and the
 consistency of the newly computed records. It saves software versions,
 source/input hashes, logs, and results. A successful full run ends with:
@@ -75,7 +75,7 @@ hyperbolicity or rerun the GAP enumeration.
 
 | Path | Purpose |
 | --- | --- |
-| `diagram/` | Signed transcriptions of Livingston's first and last diagrams, PD codes, and exact diagram correspondence checks. |
+| `diagram/` | Signed transcription of Livingston's first diagram, PD code, and combinatorial consistency checks. |
 | `inputs/` | Marked input triangulations of the two knot exteriors. |
 | `exact_pd_bridge.py` | Exact peripheral-preserving identification of PD-derived and saved exterior triangulations. |
 | `verify_geometry.py` | Verified hyperbolic volumes, short slopes, and interval comparisons. |
@@ -83,24 +83,31 @@ hyperbolicity or rerun the GAP enumeration.
 | `verify_peripheral_sage.py` | Exact exterior epimorphism and peripheral-image calculations. |
 | `check_reference_results.py` | Consistency checks on saved result records. |
 | `run_all.py` | Full native verification runner. |
-| `reference_results/` | Reference results, successful triangulations, and complete author reproduction records. |
+| `reference_results/` | Complete results, triangulations, logs, environment and source hashes from the v1.0.1 native run. |
 | `SHA256SUMS.txt` | SHA-256 checksums of the distributed files, excluding the manifest itself. |
 
 ## Verification scope and provenance
 
-The proof scripts and inputs are byte-identical to those used in the
-successful 9 December 2026 native run. The complete output of that run
-is preserved in `reference_results/author_reproduction_2026-12-09/`,
-including `run_status.json` with the source/input hashes. The reference
-records directly under `reference_results/` are also retained so that
-the default saved-record checker works without any path changes.
+The core proof scripts, input triangulations and expected intervals are
+unchanged from v1.0.0. The complete successful native run of the revised
+pipeline is distributed without modification in `reference_results/`.
+Its `run_status.json` records completion of all five steps and SHA-256
+hashes of the proof scripts and inputs; those hashes agree with the
+files distributed here. The recorded run completed on 10 December 2026
+at 23:02:11 UTC (11 December 2026, 08:02:11 JST).
+The earlier reference records are not duplicated in this release.
+The saved-record consistency checker does not rerun Sage or GAP; the
+native runner does.
 
-The original Figure 1 images are not distributed. The transcriptions
-must be compared visually with Livingston's original figure. The
-program verifies their combinatorial consistency and the marked link
-identification conditional on the transcriptions; it does not perform
-image recognition. See [diagram/README.md](diagram/README.md) for the
-source citation, conventions, and exact verification details.
+Only the first diagram is transcribed. The identification of the first and
+last underlying links, with the dotted and attaching roles exchanged, is
+used from Livingston's original construction (Section 1, pp. 524–525).
+The second diagram and its independent computational link identification
+are not needed for the proof. The original figure images are not distributed;
+readers must visually compare the first transcription with Livingston's
+figure (or the labeled diagram in the paper). The script checks the
+combinatorial consistency of that transcription, not the image itself.
+See [diagram/README.md](diagram/README.md).
 
 The proof scripts were developed with the assistance of generative AI
 and executed and checked by the author. Citation information is in

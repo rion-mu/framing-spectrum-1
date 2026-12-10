@@ -1,0 +1,40 @@
+{
+  "status": "ALL DIAGRAM CHECKS PASSED",
+  "snappy_version": "3.3.2",
+  "python_version": "3.12.16",
+  "scope": "Combinatorial checks conditional on the human transcription of the first diagram; no automated image recognition",
+  "transcription_sha256": "24e1f6db36e537dd11d6b2222897a982b651dfe0d513f8d9cfb9ef6a493fd214",
+  "source_image_asset_checks": {
+    "first_diagram_crop.png": "NOT_SUPPLIED"
+  },
+  "source_pdf_hash_check": {
+    "performed": false,
+    "expected_sha256": "d79475009b5d86c5d177b2dbb514fb25e878499c57c96b9d8c1dc984a7ca415f"
+  },
+  "first_PD_matches_main_computational_PD": true,
+  "diagram_checks": {
+    "first": {
+      "component_sizes": [
+        26,
+        10
+      ],
+      "component_directions_checked": true,
+      "self_writhes": [
+        0,
+        0
+      ],
+      "linking_matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "long_component_basic_unknot_check": true,
+      "ellipse_has_no_self_crossings": true
+    }
+  }
+}

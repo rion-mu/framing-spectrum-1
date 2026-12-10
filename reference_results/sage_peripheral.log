@@ -1,0 +1,6 @@
+SageMath: 10.10 SnapPy: 3.3.2
+Target order: 168 Aut order: 336
+EK: epimorphism orbits = 1, raw epimorphisms = 336
+  meridian order = 7; longitude = meridian^2: PASS
+EJ: epimorphism orbits = 0, raw epimorphisms = 0
+ALL PERIPHERAL PSL(2,7) CHECKS PASSED

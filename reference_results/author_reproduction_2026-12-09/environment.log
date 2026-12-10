@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "sage": "10.10",
+  "snappy": "3.3.2",
+  "spherogram": "2.4.1",
+  "gap": "4.15.1"
+}

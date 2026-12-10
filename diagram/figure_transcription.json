@@ -1,0 +1,1083 @@
+{
+  "format_version": 1,
+  "source": {
+    "citation": "Charles Livingston, Mazur manifolds and wrapping numbers of knots in S^1 x S^2, Houston Journal of Mathematics 11 (1985), no. 4, 523-533",
+    "source_pdf_filename": "1985_Mazur manifolds and the wrapping  number of knots.pdf",
+    "source_pdf_sha256": "d79475009b5d86c5d177b2dbb514fb25e878499c57c96b9d8c1dc984a7ca415f",
+    "printed_page": 525,
+    "pdf_page": 3,
+    "figure": "Figure 1, first and last diagrams"
+  },
+  "method": "Human transcription of signed Gauss words, followed by exact combinatorial checks. The checker does not read diagrams automatically.",
+  "orientation_convention": {
+    "long_component": "Travels downward on the outermost left strand.",
+    "ellipse_component": "Travels left to right on its front, lower, overpassing arc.",
+    "crossing_sign": "Sign of det(over tangent, under tangent) with x rightward and y upward.",
+    "component_order": [
+      "long attaching component",
+      "dotted ellipse"
+    ]
+  },
+  "assets": {
+    "first_diagram_crop.png": {
+      "sha256": "835bced9259d50923d252997a16adbfabb9a930b74a38a61457239400931e6f1",
+      "size_pixels": [
+        1300,
+        2000
+      ]
+    },
+    "last_diagram_crop.png": {
+      "sha256": "a9c87eaecba99003110a3ca16e6ff35e1c15f0327cb03ba24c0d8429a220eed3",
+      "size_pixels": [
+        1700,
+        1800
+      ]
+    },
+    "livingston_figure1_annotated.pdf": {
+      "sha256": "0b6a3b274af73db38b9ef05fe5c0e47c5901acb0440cd1915426eda8f5946d65"
+    }
+  },
+  "diagrams": {
+    "first": {
+      "pd": [
+        [
+          15,
+          20,
+          16,
+          21
+        ],
+        [
+          22,
+          12,
+          23,
+          11
+        ],
+        [
+          10,
+          22,
+          11,
+          21
+        ],
+        [
+          6,
+          20,
+          7,
+          19
+        ],
+        [
+          16,
+          2,
+          17,
+          1
+        ],
+        [
+          5,
+          2,
+          6,
+          3
+        ],
+        [
+          25,
+          12,
+          0,
+          13
+        ],
+        [
+          9,
+          0,
+          10,
+          1
+        ],
+        [
+          29,
+          25,
+          30,
+          24
+        ],
+        [
+          32,
+          17,
+          33,
+          18
+        ],
+        [
+          30,
+          13,
+          31,
+          14
+        ],
+        [
+          31,
+          9,
+          32,
+          8
+        ],
+        [
+          33,
+          5,
+          34,
+          4
+        ],
+        [
+          23,
+          29,
+          24,
+          28
+        ],
+        [
+          18,
+          35,
+          19,
+          26
+        ],
+        [
+          14,
+          27,
+          15,
+          28
+        ],
+        [
+          7,
+          27,
+          8,
+          26
+        ],
+        [
+          3,
+          35,
+          4,
+          34
+        ]
+      ],
+      "words": [
+        [
+          {
+            "crossing": 7,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 4,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 5,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 17,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 12,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 5,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 3,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 16,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 11,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 7,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 2,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 1,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 6,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 10,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 15,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 0,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 4,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 9,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 14,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 3,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 0,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 2,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 1,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 13,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 8,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 6,
+            "over_under": "U",
+            "sign": -1
+          }
+        ],
+        [
+          {
+            "crossing": 16,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 15,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 13,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 8,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 10,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 11,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 9,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 12,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 17,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 14,
+            "over_under": "O",
+            "sign": -1
+          }
+        ]
+      ],
+      "signs": [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "coordinates": [
+        [
+          866,
+          1252
+        ],
+        [
+          254,
+          1042
+        ],
+        [
+          287,
+          1042
+        ],
+        [
+          833,
+          1219
+        ],
+        [
+          833,
+          1280
+        ],
+        [
+          802,
+          1248
+        ],
+        [
+          254,
+          994
+        ],
+        [
+          294,
+          994
+        ],
+        [
+          1042,
+          981
+        ],
+        [
+          778,
+          980
+        ],
+        [
+          935,
+          972
+        ],
+        [
+          897,
+          970
+        ],
+        [
+          747,
+          984
+        ],
+        [
+          1042,
+          1092
+        ],
+        [
+          778,
+          1098
+        ],
+        [
+          935,
+          1103
+        ],
+        [
+          897,
+          1105
+        ],
+        [
+          747,
+          1092
+        ]
+      ],
+      "component_sizes": [
+        26,
+        10
+      ],
+      "self_writhes": [
+        0,
+        0
+      ],
+      "linking_number": 1,
+      "crossing_label_prefix": "C",
+      "crop": "first_diagram_crop.png",
+      "component_roles": [
+        {
+          "index": 0,
+          "role": "attaching component",
+          "name": "K"
+        },
+        {
+          "index": 1,
+          "role": "dotted component",
+          "name": "ellipse"
+        }
+      ],
+      "tangent_vectors": [
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    "last": {
+      "pd": [
+        [
+          0,
+          17,
+          1,
+          18
+        ],
+        [
+          10,
+          1,
+          11,
+          2
+        ],
+        [
+          27,
+          17,
+          28,
+          16
+        ],
+        [
+          11,
+          27,
+          12,
+          26
+        ],
+        [
+          4,
+          15,
+          5,
+          16
+        ],
+        [
+          12,
+          5,
+          13,
+          6
+        ],
+        [
+          23,
+          15,
+          24,
+          14
+        ],
+        [
+          13,
+          23,
+          14,
+          22
+        ],
+        [
+          2,
+          7,
+          3,
+          8
+        ],
+        [
+          3,
+          21,
+          4,
+          20
+        ],
+        [
+          25,
+          7,
+          26,
+          6
+        ],
+        [
+          24,
+          21,
+          25,
+          22
+        ],
+        [
+          8,
+          31,
+          9,
+          30
+        ],
+        [
+          35,
+          10,
+          30,
+          9
+        ],
+        [
+          19,
+          31,
+          20,
+          32
+        ],
+        [
+          34,
+          18,
+          35,
+          19
+        ],
+        [
+          28,
+          33,
+          29,
+          32
+        ],
+        [
+          33,
+          0,
+          34,
+          29
+        ]
+      ],
+      "words": [
+        [
+          {
+            "crossing": 0,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 1,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 8,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 9,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 4,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 5,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 10,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 8,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 12,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 13,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 1,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 3,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 5,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 7,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 6,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 4,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 2,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 0,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 15,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 14,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 9,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 11,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 7,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 6,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 11,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 10,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 3,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 2,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 16,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 17,
+            "over_under": "O",
+            "sign": 1
+          }
+        ],
+        [
+          {
+            "crossing": 12,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 14,
+            "over_under": "O",
+            "sign": -1
+          },
+          {
+            "crossing": 16,
+            "over_under": "O",
+            "sign": 1
+          },
+          {
+            "crossing": 17,
+            "over_under": "U",
+            "sign": 1
+          },
+          {
+            "crossing": 15,
+            "over_under": "U",
+            "sign": -1
+          },
+          {
+            "crossing": 13,
+            "over_under": "U",
+            "sign": 1
+          }
+        ]
+      ],
+      "signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "coordinates": [
+        [
+          663,
+          794
+        ],
+        [
+          714,
+          794
+        ],
+        [
+          663,
+          843
+        ],
+        [
+          714,
+          843
+        ],
+        [
+          663,
+          905
+        ],
+        [
+          714,
+          905
+        ],
+        [
+          663,
+          949
+        ],
+        [
+          714,
+          949
+        ],
+        [
+          813,
+          1006
+        ],
+        [
+          758,
+          1058
+        ],
+        [
+          805,
+          931
+        ],
+        [
+          764,
+          994
+        ],
+        [
+          1148,
+          918
+        ],
+        [
+          1153,
+          795
+        ],
+        [
+          1188,
+          921
+        ],
+        [
+          1196,
+          794
+        ],
+        [
+          1366,
+          913
+        ],
+        [
+          1368,
+          804
+        ]
+      ],
+      "component_sizes": [
+        30,
+        6
+      ],
+      "self_writhes": [
+        0,
+        0
+      ],
+      "linking_number": 1,
+      "crossing_label_prefix": "D",
+      "crop": "last_diagram_crop.png",
+      "component_roles": [
+        {
+          "index": 0,
+          "role": "attaching component",
+          "name": "J"
+        },
+        {
+          "index": 1,
+          "role": "dotted component",
+          "name": "ellipse"
+        }
+      ]
+    }
+  },
+  "expected_correspondence": {
+    "cusp_images": [
+      1,
+      0
+    ],
+    "cusp_maps": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "extends_to_link": true
+  }
+}

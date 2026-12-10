@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "Exact consistency checks on supplied result records only",
+  "native_verified_geometry_executed": false,
+  "native_gap_counts_executed": false,
+  "volume_records_checked": 66,
+  "finite_presentations_checked": 2,
+  "fkp_squared_differences": {
+    "K": "17742100991/75295360000",
+    "J": "5950156294221317/1277705817092250000"
+  },
+  "overlapping_pairs": [
+    [
+      0,
+      0
+    ]
+  ],
+  "disjoint_pairs": 249,
+  "minimum_rational_interval_gap": "837/50000",
+  "closest_pairs": [
+    [
+      3,
+      8
+    ]
+  ]
+}
